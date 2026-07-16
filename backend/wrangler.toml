@@ -1,0 +1,14 @@
+name = "soterrados-api"
+main = "src/index.js"
+account_id = "fd3b3925425a86b97c7b578e560c003c"
+compatibility_date = "2024-03-09"
+
+# Habilitamos el Cron Job para limpiar la base de datos cada 1 hora automáticamente
+[triggers]
+crons = ["0 * * * *"]
+
+# Conexión a la base de datos D1
+[[d1_databases]]
+binding = "DB"
+database_name = "r1"
+database_id = "f3823904-6c83-4ea5-9796-419934ae412b"
